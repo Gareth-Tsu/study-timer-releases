@@ -1,0 +1,5 @@
+versionCode=1018
+versionName=0.2.0
+sha256=43907d04326bed5e41e86400e28cf2c1234c01f30eeaddf14bc70d4d8e603bed
+size=34623248
+commit=0bcfb8e
